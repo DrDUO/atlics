@@ -1,7 +1,7 @@
 <div align="center">
 
 # ATLICS
-### Adaptive Traffic Light Control System — for Lagos State, Nigeria
+### Adaptive Traffic Light Control System — Case Study: Lagos State, Nigeria
 
 *Queue-aware, edge-intelligent traffic signal control that turns fixed timers into decisions based on what is actually on the road.*
 

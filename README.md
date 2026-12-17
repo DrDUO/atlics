@@ -118,5 +118,5 @@ Incident detection, emergency green wave and a fallback-mode node during a grid 
 
 Concept and design stage, prepared for presentation to Lagos State stakeholders and international audiences.
 
-**Project owner / contact:** _add your name, organisation and email here_
-**License:** _add a license (for example CC BY 4.0 for documentation) before publishing_
+**Project owner / contact:** _DUO, dosumuololade.u@gmail.com_
+**License:** _© 2026 DUO. All Rights Reserved_
